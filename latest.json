@@ -1,6 +1,7 @@
 {
-  "build": 24,
-  "url": "https://shinwb.github.io/one-shot-chain-ota/bundles/24.zip",
-  "checksum": "62ed2b98883a284043c984456a8da05f3eb655785d89ef3c3b36875628e9be28",
-  "date": "2026-12-29T21:59:01.882Z"
+  "build": 25,
+  "url": "https://shinwb.github.io/one-shot-chain-ota/bundles/25.zip",
+  "checksum": "ecb4d090fb56939dd9a86c6fd246a324614bcefed3117b97f0ab2c0fb0cbbb22",
+  "date": "2026-12-29T22:16:26.890Z",
+  "sig": "IRlgza9CAxKYCw49JbNpd+OdpF8+KWBIMPwccPB+QTjL6CstpkPC/OAtzb+GsARWnfx1B0ZUr+fvBMaXQhPYVA=="
 }
